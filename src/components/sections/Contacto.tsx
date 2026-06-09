@@ -11,7 +11,7 @@ export function Contacto() {
             <Reveal>
               <SectionTitle
                 eyebrow="Contacto"
-                title="Hablemos de música."
+                title="Hablemos"
                 description="Para conciertos o colaboraciones, déjame un mensaje."
               />
             </Reveal>
